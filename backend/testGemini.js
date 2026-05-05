@@ -1,4 +1,4 @@
-require('dotenv').config({ path: '../../.env' });
+require('dotenv').config({ path: '../.env' });
 const { analyzeWithGemini } = require('./geminiService');
 
 async function test() {
